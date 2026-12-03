@@ -16,8 +16,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-research-and-development",
-          title: "Research and Development",
+        },{id: "nav-research",
+          title: "Research",
           description: "Research projects and the tools I build.",
           section: "Navigation",
           handler: () => {
