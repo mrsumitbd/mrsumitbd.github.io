@@ -9,7 +9,7 @@ display_categories: [research, development]
 horizontal: false
 ---
 
-<h2 class="category">Research</h2>
+<h2 class="category">Research Themes</h2>
 <hr>
 
 <div class="container-fluid">
