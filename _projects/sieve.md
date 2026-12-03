@@ -3,7 +3,7 @@ layout: page
 title: SIEVE
 description: A parameterized GitHub corpus builder for contamination-free, post-cutoff code evaluation.
 img: assets/img/SIEVE-pipeline.png
-importance: 1
+importance: 3
 category: research
 ---
 

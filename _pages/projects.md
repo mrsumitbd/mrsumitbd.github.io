@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Projects
+title: Research
 permalink: /projects/
-description: A collection of my research and development work.
+description: Current research themes and development work.
 nav: true
-nav_order: 6
+nav_order: 2
 display_categories: [research, development]
 horizontal: false
 ---
