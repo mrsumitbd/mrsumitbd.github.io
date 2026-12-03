@@ -23,6 +23,15 @@
 "EASE":
   color: "#f39c12" # Lighter Orange
 
+"EASE DS":
+  color: "#f39c12" # EASE Doctoral Symposium
+
+"HICSS":
+  color: "#8e7cc3" # Muted Purple
+
+"MIWAI":
+  color: "#7f8c8d" # Gray
+
 # --- Journals ---
 "TOSEM":
   color: "#16a085" # Lighter Teal (Green Sea)
