@@ -3,8 +3,8 @@ layout: page
 title: SIEVE
 description: A parameterized GitHub corpus builder for contamination-free, post-cutoff code evaluation.
 img: assets/img/SIEVE-pipeline.png
-importance: 3
-category: research
+importance: 1
+category: development
 ---
 
 **SIEVE (Software Ingestion & Extraction for Verifiable Evaluation)** is a parameterized GitHub corpus builder for software engineering research.

@@ -1,15 +1,15 @@
 ---
 layout: page
-title: Research
+title: Research and Development
 permalink: /projects/
-description: Current research themes and development work.
+description: Research projects and the tools I build.
 nav: true
 nav_order: 2
 display_categories: [research, development]
 horizontal: false
 ---
 
-<h2 class="category">Research Themes</h2>
+<h2 class="category">Projects</h2>
 <hr>
 
 <div class="container-fluid">
@@ -27,7 +27,7 @@ horizontal: false
 
 <br>
 
-<h2 class="category">Development</h2>
+<h2 class="category">Tools</h2>
 <hr>
 
 <div class="container-fluid">
