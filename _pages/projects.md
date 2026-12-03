@@ -14,7 +14,8 @@ horizontal: false
 
 <div class="container-fluid">
   <div class="row">
-  {% for project in site.projects %}
+  {% assign sorted_projects = site.projects | sort: "importance" %}
+  {% for project in sorted_projects %}
     {% if project.category == 'research' %}
       <div class="col-12 col-md-6 mb-4">
         {% include projects.liquid %}
@@ -31,7 +32,8 @@ horizontal: false
 
 <div class="container-fluid">
   <div class="row">
-  {% for project in site.projects %}
+  {% assign sorted_projects = site.projects | sort: "importance" %}
+  {% for project in sorted_projects %}
     {% if project.category == 'development' %}
       <div class="col-12 col-md-6 mb-4">
         {% include projects.liquid %}
