@@ -37,8 +37,6 @@ Alongside research, I have worked in industry. Most recently I was a Senior Rese
 
 **Research interests:** LLMs for code, evaluation of LLMs and coding agents, mechanistic interpretability, empirical software engineering, NLP.
 
-**Quick links:** [CV (PDF)](/assets/pdf/CV.pdf) · [Research, teaching and diversity statements](/statements/) · [Publications](/publications/)
-
 When I am not coding (usually in **Python**) or writing, you might find me chasing after my three-year-old. You can also often spot me exploring the streets of Toronto and Montreal, camera in hand. Other times, I’m likely at a cozy café with my beautiful wife, taking a break from the joys and exhaustion of parenting, though we usually end up talking about our little one. If I’m alone, I might be at that same café, daydreaming about a pilgrimage to Mecca and Medina or a future culinary adventure in Japan with my family.
 
 
