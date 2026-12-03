@@ -16,12 +16,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-achievements",
-          title: "Achievements",
-          description: "",
+        },{id: "nav-research",
+          title: "Research",
+          description: "Current research themes and development work.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/awards/";
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-statements",
+          title: "Statements",
+          description: "My research, teaching and diversity statements.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/statements/";
           },
         },{id: "nav-experience",
           title: "Experience",
@@ -30,26 +37,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/resume/";
           },
+        },{id: "nav-achievements",
+          title: "Achievements",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/awards/";
+          },
         },{id: "nav-blog",
           title: "Blog",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
-          },
-        },{id: "nav-photography",
-          title: "Photography",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/photography/";
-          },
-        },{id: "nav-projects",
-          title: "Projects",
-          description: "A collection of my research and development work.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
           },
         },{id: "nav-contact",
           title: "Contact",
@@ -119,24 +119,34 @@ ninja.data = [{
           section: "News",},{id: "news-paper-accepted-at-empirical-software-engineering-emse-beyond-synthetic-benchmarks-evaluating-llm-performance-on-real-world-class-level-python-code-generation",
           title: 'Paper accepted at Empirical Software Engineering (EMSE) — Beyond Synthetic Benchmarks: Evaluating LLM...',
           description: "",
-          section: "News",},{id: "news-actively-seeking-industry-and-research-roles-in-ml-ai-engineering-applied-science-and-data-science-open-to-opportunities-across-canada-and-the-us",
-          title: 'Actively seeking industry and research roles in ML/AI Engineering, Applied Science, and Data...',
+          section: "News",},{id: "news-open-to-research-scientist-and-research-engineer-roles-as-well-as-industrial-postdoc-and-faculty-positions-in-canada-and-the-us",
+          title: 'Open to Research Scientist and Research Engineer roles, as well as industrial postdoc...',
           description: "",
-          section: "News",},{id: "projects-codeprobe",
-          title: 'CodeProbe',
-          description: "A universal, interpretable detector for LLM-generated code.",
+          section: "News",},{id: "projects-ai-agent-code-in-open-source",
+          title: 'AI Agent Code in Open Source',
+          description: "Does code written by AI coding agents survive after it is merged?",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/codeprobe/";
-            },},{id: "projects-context-aware-code-generation",
-          title: 'Context-Aware Code Generation',
-          description: "Investigating the impact of environment on LLM code stability.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/context_aware/";
+              window.location.href = "/projects/agent_code_survival/";
             },},{id: "projects-craft",
           title: 'CRAFT',
           description: "Contextual Repair Agent for Flaky Tests - A Multi-Agent VS Code extension.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/craft/";
+            },},{id: "projects-detecting-llm-generated-code",
+          title: 'Detecting LLM-Generated Code',
+          description: "How detectable is code from contemporary LLMs, at function and class level?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/llm_code_detection/";
+            },},{id: "projects-mechanistic-interpretability-of-code-llms",
+          title: 'Mechanistic Interpretability of Code LLMs',
+          description: "Why do code LLMs write failing code, and can that explanation repair it?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mech_interp/";
+            },},{id: "projects-real-world-code-generation-benchmarks",
+          title: 'Real-World Code Generation Benchmarks',
+          description: "RealClassEval and OpenClassGen, testing LLMs on real classes instead of synthetic tasks.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/realworld_benchmarks/";
             },},{id: "projects-sieve",
           title: 'SIEVE',
           description: "A parameterized GitHub corpus builder for contamination-free, post-cutoff code evaluation.",
@@ -184,4 +194,30 @@ ninja.data = [{
         handler: () => {
           window.open("", "_blank");
         },
-      },];
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
