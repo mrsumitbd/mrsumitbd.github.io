@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Research and Development
+title: Research
 permalink: /projects/
 description: Research projects and the tools I build.
 nav: true
